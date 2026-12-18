@@ -34,51 +34,6 @@ I'm **Aheli Jana**, a **B.Tech CSE (AI & ML)** student passionate about **Artifi
 
 ---
 
-<h3 align="center">Latest Projects Showcase</h3>
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" align="center">
-        <a href="https://github.com/janaaheli7/AAPKE-LIE">
-          <img src="./assets/projects/aapke-liye.svg" alt="Aapke Liye — FastAPI, Google Gemini & React" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://github.com/janaaheli7/NASA-SPACEAPP-CHALLENGE">
-          <img src="./assets/projects/lunawise.svg" alt="LunaWise — NASA Space Apps Challenge 2026" width="100%" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center">
-        <a href="https://github.com/janaaheli7/Pals">
-          <img src="./assets/projects/pals.svg" alt="PALS — Personal AI Life & Shopping Companions" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://github.com/janaaheli7/BNB26_Opus_Internal_Round">
-          <img src="./assets/projects/relearn.svg" alt="Re:Learn — Misconception Graph Algebra Tutor" width="100%" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" align="center">
-        <a href="https://janaaheli7.github.io/libary_system/">
-          <img src="./assets/projects/library-system.svg" alt="Library System — Kotlin & Ktor Web Demo" width="100%" />
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <a href="https://janaaheli7.github.io/college_event/">
-          <img src="./assets/projects/college-event.svg" alt="College Event — Interactive Web Portal" width="100%" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br />
-
 <div align="center">
   <img src="./assets/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
 </div>
