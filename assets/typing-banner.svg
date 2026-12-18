@@ -1,0 +1,37 @@
+<svg width="860" height="58" viewBox="0 0 860 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="typeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <clipPath id="clip1"><rect x="0" y="0" width="240" height="58">
+      <animate attributeName="width" values="240;740;740;0;0;0;0;0;240" keyTimes="0;0.12;0.28;0.33;0.34;0.66;0.67;0.97;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="clip2"><rect x="0" y="0" width="0" height="58">
+      <animate attributeName="width" values="0;0;0;0;740;740;0;0;0" keyTimes="0;0.33;0.34;0.35;0.48;0.62;0.66;0.67;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="clip3"><rect x="0" y="0" width="0" height="58">
+      <animate attributeName="width" values="0;0;0;0;0;0;0;740;740;0" keyTimes="0;0.33;0.34;0.66;0.67;0.68;0.69;0.82;0.95;1" dur="12s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="57" rx="12" fill="#0d1117" stroke="#3b1d2e" stroke-width="1"/>
+  <circle cx="24" cy="29" r="5" fill="#ec4899">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="42" cy="29" r="5" fill="#facc15">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="64" y="35" fill="#9ca3af" font-size="16" font-weight="700" font-family="'Consolas', 'Courier New', monospace">&gt;_</text>
+
+  <g clip-path="url(#clip1)">
+    <text x="96" y="35" fill="url(#typeGrad)" font-size="17" font-weight="700" font-family="'Consolas', 'Courier New', monospace">B.Tech CSE (AI &amp; ML) Student • Exploring Deep Learning &amp; GenAI</text>
+  </g>
+  <g clip-path="url(#clip2)">
+    <text x="96" y="35" fill="url(#typeGrad)" font-size="17" font-weight="700" font-family="'Consolas', 'Courier New', monospace">Building Intelligent Applications &amp; Exploring AI Research</text>
+  </g>
+  <g clip-path="url(#clip3)">
+    <text x="96" y="35" fill="url(#typeGrad)" font-size="17" font-weight="700" font-family="'Consolas', 'Courier New', monospace">Always Learning, Experimenting &amp; Shipping Impactful Projects</text>
+  </g>
+</svg>
